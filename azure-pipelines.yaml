@@ -2,7 +2,7 @@ resources:
   repositories:
   - repository: cnp-azuredevops-libraries
     type: github
-    ref: refs/heads/master
+    ref: refs/heads/platops/DTSPO-35095-ado-nagger-module-branches
     name: hmcts/cnp-azuredevops-libraries
     endpoint: 'hmcts'
 
@@ -17,7 +17,7 @@ parameters:
 
   - name: kvConnectedServiceName
     type: string
-    default: azurerm-sandbox
+    default: DCD-CFT-Sandbox-WIF
 
   - name: environments
     displayName: Environment to run
